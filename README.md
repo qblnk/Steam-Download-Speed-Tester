@@ -1,63 +1,74 @@
 # Steam Download Speed Tester
 
-A desktop application for testing download speeds from Steam CDN servers.
-Users select a drive, click **one button** — the program tests all Steam download region profiles, displays the best region and best CDN, and then deletes all temporary files.
+Настольное приложение для проверки скорости загрузки с CDN-серверов Steam.
+Пользователь выбирает диск, нажимает **одну кнопку** — программа проверяет все
+профили регионов загрузки Steam, показывает лучший регион и лучший CDN, а затем
+удаляет все временные файлы.
 
-The interface is built with **CustomTkinter** using a dark theme inspired by the Steam client.
+Интерфейс выполнен на **CustomTkinter** в тёмной стилистике клиента Steam.
 
-![Application Screenshot](assets/screenshot.png)
-
----
-
-## Features
-
-- **One-click testing for all regions.** No need to manually select a country or server: the app automatically iterates through the entire catalog.
-- **32 Steam region profiles** and **160 enabled CDN servers**.
-- **Real downloads with disk writing**, not a simulated speed.
-- **Clear recommendations:** best region, best CDN, speed, and ping.
-- **Speed in Mbps** — the same units shown by Steam, ISPs, and Speedtest websites.
-- **Total throughput** during testing and peak total speed afterward.
-- **Automatic cleanup:** temporary files are deleted after the test, upon cancellation, and when the window is closed.
-- **Disk check:** minimum free space requirement and a real write test before starting.
-- **One-click cancellation** with proper thread termination and cleanup.
-- **Retries and timeouts** for unstable connections.
-- **Logs** with rotation for troubleshooting.
-- **Ready-to-use Windows exe** in the `dist/` folder.
+![Скриншот приложения](assets/screenshot.png)
 
 ---
 
-## How It Works
+## Возможности
 
-1. The app retrieves the list of available drives and checks the selected path.
-2. Before starting, a temporary folder is created, and a real write test is performed.
-3. Each CDN server downloads test data for a specified duration.
-4. Bytes are written to disk, so the result accounts for both the network and drive speed.
-5. Results are grouped by region: the fastest CDN is selected for each region.
-6. Regions are sorted by speed, with the best one highlighted in green.
-7. The temporary folder is deleted; settings and logs are saved separately.
-
-The testing parameters are optimized for the average user and require no configuration:
-**2 seconds per server, 1 repeat, 8 parallel threads, 1 retry on error, 128 KB blocks, minimum 512 MB free space.**
-
-A full test usually takes **40–60 seconds**, depending on internet speed and latency to the CDN.
+- **Проверка всех регионов одной кнопкой.** Не нужно вручную выбирать страну или
+  сервер: приложение само обходит весь каталог.
+- **32 профиля регионов Steam** и **160 включённых CDN-серверов**.
+- **Реальная загрузка с записью на диск**, а не имитация скорости.
+- **Понятная рекомендация:** лучший регион, лучший CDN, скорость и пинг.
+- **Скорость в Мбит/с** — в тех же единицах, которые показывают Steam, провайдер
+  и сайты Speedtest.
+- **Суммарный поток** во время проверки и пиковая суммарная скорость после неё.
+- **Автоматическая очистка:** временные файлы удаляются после проверки, при
+  отмене и при закрытии окна.
+- **Проверка диска:** минимальный объём свободного места и тест реальной записи
+  перед стартом.
+- **Отмена в один клик** с корректной остановкой потоков и очисткой.
+- **Повторы и тайм-ауты** для нестабильных соединений.
+- **Логи** с ротацией для диагностики проблем.
+- **Готовый Windows exe** в папке `dist/`.
 
 ---
 
-## Quick Start
+## Как это работает
 
-### Pre-built exe (Windows)
+1. Приложение получает список доступных дисков и проверяет выбранный путь.
+2. Перед стартом создаётся временная папка и проверяется реальная запись.
+3. Каждый CDN-сервер скачивает тестовые данные в течение заданного времени.
+4. Байты записываются на диск, поэтому результат учитывает не только сеть, но и
+   скорость накопителя.
+5. Результаты группируются по регионам: для каждого региона выбирается его самый
+   быстрый CDN.
+6. Регионы сортируются по скорости, лучший подсвечивается зелёным.
+7. Временная папка удаляется, настройки и логи сохраняются отдельно.
 
-1. Open the `dist/` folder.
-2. Run `SteamDownloadSpeedTester.exe`.
-3. Select a drive.
-4. Click **"▶ TEST ALL REGIONS"**.
-5. Wait for completion and check the recommendation.
+Параметры проверки подобраны для обычного пользователя и не требуют настройки:
+**2 секунды на сервер, 1 повтор, 8 параллельных потоков, 1 повторная попытка при
+ошибке, блоки по 128 КБ, минимум 512 МБ свободного места.**
 
-No installation required. The app does not change Steam settings or require administrator rights.
+Полная проверка обычно занимает **40–60 секунд** и зависит от скорости интернета
+и задержки до CDN.
 
-### From source
+---
 
-Requirements: **Python 3.10+**, Tkinter, `requests`, `psutil`, `customtkinter`.
+## Быстрый старт
+
+### Готовый exe (Windows)
+
+1. Откройте папку `dist/`.
+2. Запустите `SteamDownloadSpeedTester.exe`.
+3. Выберите диск.
+4. Нажмите **«▶ ПРОВЕРИТЬ ВСЕ РЕГИОНЫ»**.
+5. Дождитесь окончания и посмотрите рекомендацию.
+
+Установка не требуется. Приложение не изменяет настройки Steam и не требует прав
+администратора.
+
+### Из исходников
+
+Требования: **Python 3.10+**, Tkinter, `requests`, `psutil`, `customtkinter`.
 
 #### Windows
 
@@ -67,3 +78,188 @@ py -3.10 -m venv .venv
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python main.py
+```
+
+Tkinter входит в стандартный установщик Python для Windows. Если его нет,
+переустановите Python с компонентом **tcl/tk and IDLE**.
+
+#### Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+sudo apt install python3-tk   # Debian/Ubuntu, если Tkinter не установлен
+python main.py
+```
+
+#### macOS
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
+
+---
+
+## Использование
+
+1. Запустите приложение.
+2. Выберите диск или папку, куда программа будет временно скачивать тестовые
+   данные. Можно нажать **«Обзор…»** и указать любую папку.
+3. Нажмите **«▶ ПРОВЕРИТЬ ВСЕ РЕГИОНЫ»**.
+4. Следите за прогрессом, текущим сервером и суммарным потоком.
+5. В блоке **«Рекомендация»** появится лучший регион и лучший CDN.
+   Регион можно скопировать кнопкой **«Копировать регион»**.
+6. Ниже показан рейтинг регионов: скорость, пинг и лучший CDN каждого профиля.
+7. Кнопка **«Остановить»** прерывает проверку и запускает очистку.
+
+Все временные файлы создаются в скрытой папке на выбранном диске и удаляются
+автоматически. Перед стартом программа проверяет, что на диске не меньше
+**512 МБ** свободного места и что запись действительно возможна.
+
+---
+
+## Как читать результаты
+
+| Поле | Значение |
+|---|---|
+| **Регион загрузки** | Профиль региона Steam, для которого выполнялся замер. |
+| **Скорость (Мбит/с)** | Полученные байты × 8 / время замера. 1 Мбит/с = 1 000 000 бит/с. |
+| **Пинг (мс)** | Минимальная задержка ответа CDN при замере. |
+| **Лучший CDN** | Самый быстрый хост внутри этого региона. |
+
+Скорость в таблице — результат **одного потока** на один CDN. Steam при загрузке
+открывает несколько соединений одновременно, поэтому его итоговая скорость может
+быть выше. Во время проверки приложение показывает **суммарный поток** по всем
+параллельным замерам и запоминает пиковое значение — это ближайший ориентир к
+тому, что вы увидите в Steam.
+
+Пример: 16,67 МБ/с — это примерно **133 Мбит/с** (16,67 × 8). Если Steam
+показывает около 300 Мбит/с, он качает несколькими потоками, и суммарная скорость
+получается выше одиночного замера.
+
+Скорость зависит от провайдера, Wi-Fi, VPN, антивируса, фоновых загрузок и
+текущей нагрузки CDN. Для более надёжной оценки запустите проверку 2–3 раза в
+разное время.
+
+---
+
+## Важное ограничение
+
+Valve не публикует полный список региональных CDN-адресов. Начиная примерно с
+2024 года настройка «Регион загрузки» в Steam **не управляет выбором CDN
+напрямую**: клиент сам выбирает ближайший узел через DNS/Anycast и геолокацию.
+
+Поэтому приложение работает так:
+
+- измеряет реальную скорость публичных CDN-хостов Steam;
+- группирует результаты по профилям регионов Steam и показывает лучший профиль;
+- честно предупреждает в интерфейсе, что итоговый регион выставляется в Steam
+  вручную, а CDN клиент может выбрать автоматически.
+
+Это не официальный инструмент Valve. Приложение не обходит авторизацию, не
+скачивает платный контент и не изменяет настройки Steam.
+
+---
+
+## Сборка exe (Windows)
+
+```bat
+python -m pip install --upgrade pyinstaller
+pyinstaller --noconfirm --clean --windowed --onefile ^
+  --name SteamDownloadSpeedTester ^
+  --icon "assets\icon.ico" ^
+  --collect-all customtkinter ^
+  --add-data "servers.json;." ^
+  --add-data "assets\icon.ico;assets" ^
+  main.py
+```
+
+Готовый файл: `dist\SteamDownloadSpeedTester.exe`. Также можно запустить
+`build_exe.bat` — он установит PyInstaller и соберёт приложение.
+
+Для Linux/macOS замените разделитель в `--add-data` на `:`.
+
+Если exe не запускается, соберите без `--windowed`, чтобы увидеть консольный
+traceback.
+
+---
+
+## Публикация на GitHub
+
+1. Создайте пустой репозиторий на GitHub.
+2. Загрузите содержимое этой папки: исходники, `assets/`, документацию и `dist/`.
+3. Проверьте, что в репозиторий не попали `__pycache__/`, `.venv/` и `build/` —
+   они уже перечислены в `.gitignore`.
+4. Готовый exe занимает около 36 МБ. Если веб-интерфейс GitHub не принимает файл
+   такого размера, используйте GitHub Desktop или `git push`, либо прикрепите exe
+   к разделу **Releases**.
+
+---
+
+## Структура проекта
+
+| Файл | Назначение |
+|---|---|
+| `main.py` | Точка входа: DPI, логирование, обработка ошибок. |
+| `gui.py` | Интерфейс: диск, одна кнопка, рекомендация, таблица результатов. |
+| `speedtest.py` | Фоновый движок замеров, повторы, запись на диск, события. |
+| `servers.py` | Модель каталога регионов и CDN, работа с `servers.json`. |
+| `disk_utils.py` | Список дисков, проверка записи и места, временная папка. |
+| `config.py` | Пути, настройки, ротация логов, атомарная запись. |
+| `servers.json` | 32 профиля регионов и 192 записи CDN (160 включены). |
+| `assets/` | Иконка приложения и скриншот. |
+| `requirements.txt` | Зависимости Python. |
+| `build_exe.bat` | Сборка Windows exe. |
+| `SteamDownloadSpeedTester.spec` | Конфигурация PyInstaller. |
+| `dist/` | Готовый `SteamDownloadSpeedTester.exe`. |
+
+---
+
+## Где хранятся настройки и логи
+
+- Windows: `%APPDATA%\SteamDownloadSpeedTester\`
+- macOS: `~/Library/Application Support/SteamDownloadSpeedTester/`
+- Linux: `~/.local/share/SteamDownloadSpeedTester/`
+
+Там находятся `settings.json` (выбранный диск и размер окна) и `logs/` с
+ротацией. Каталог серверов `servers.json` лежит рядом с `main.py`; в собранном
+exe используется встроенная копия.
+
+---
+
+## Частые вопросы
+
+**Почему скорость ниже, чем в Steam?**
+Приложение измеряет один поток на CDN, а Steam качает несколькими соединениями.
+Смотрите на суммарный поток и пиковую суммарную скорость, а также запускайте
+проверку несколько раз.
+
+**Почему некоторые серверы не дают результат?**
+CDN может быть недоступен из вашей сети, отвечать медленно или блокировать
+запросы. Приложение делает повторную попытку, а ошибки не мешают остальным
+замерам.
+
+**Нужен ли VPN?**
+Нет. VPN может изменить маршрут до CDN и исказить результат.
+
+**Безопасно ли это?**
+Приложение скачивает только публичные тестовые файлы Steam, пишет их во
+временную папку и удаляет после проверки. Оно не трогает файлы Steam и не
+требует авторизации.
+
+**Можно ли запускать на Linux или macOS?**
+Да, из исходников. Готовый exe собран для Windows.
+
+---
+
+## Лицензия
+
+MIT. Подробности в файле [LICENSE](LICENSE).
+
+Steam и логотип Steam являются товарными знаками Valve Corporation. Проект не
+связан с Valve и не одобрен ею.
