@@ -233,4 +233,5 @@ MIT. Подробности в файле [LICENSE](LICENSE).
 Steam и логотип Steam являются товарными знаками Valve Corporation. Проект не
 связан с Valve и не одобрен ею.
 
-поддержка - TNmT4JFVhDvGCQEvYdh68ZYkNfJBy7BAts USDT TRC20
+## Поддержка
+TNmT4JFVhDvGCQEvYdh68ZYkNfJBy7BAts USDT TRC20
