@@ -1,0 +1,2151 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-11-30T00:00:00+00:00",
+  "note": "Steam download region profiles. Global Steam CDN hosts are used for regions: the specific edge is selected by DNS/Anycast. There is no official public list of regional CDN URLs.",
+  "regions": [
+    {
+      "id": "russia-moscow",
+      "name": "Russia — Moscow",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "russia-moscow-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Russia — Moscow",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-moscow-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Russia — Moscow",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-moscow-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Russia — Moscow",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-moscow-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Russia — Moscow",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-moscow-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Russia — Moscow",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-moscow-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Russia — Moscow",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "russia-saint-petersburg",
+      "name": "Russia — Saint Petersburg",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "russia-saint-petersburg-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Russia — Saint Petersburg",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-saint-petersburg-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Russia — Saint Petersburg",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-saint-petersburg-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Russia — Saint Petersburg",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-saint-petersburg-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Russia — Saint Petersburg",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-saint-petersburg-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Russia — Saint Petersburg",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-saint-petersburg-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Russia — Saint Petersburg",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "russia-yekaterinburg",
+      "name": "Russia — Yekaterinburg",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "russia-yekaterinburg-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Russia — Yekaterinburg",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-yekaterinburg-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Russia — Yekaterinburg",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-yekaterinburg-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Russia — Yekaterinburg",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-yekaterinburg-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Russia — Yekaterinburg",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-yekaterinburg-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Russia — Yekaterinburg",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-yekaterinburg-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Russia — Yekaterinburg",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "russia-novosibirsk",
+      "name": "Russia — Novosibirsk",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "russia-novosibirsk-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Russia — Novosibirsk",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-novosibirsk-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Russia — Novosibirsk",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-novosibirsk-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Russia — Novosibirsk",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-novosibirsk-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Russia — Novosibirsk",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-novosibirsk-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Russia — Novosibirsk",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "russia-novosibirsk-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Russia — Novosibirsk",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "austria",
+      "name": "Austria",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "austria-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Austria",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "austria-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Austria",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "austria-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Austria",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "austria-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Austria",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "austria-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Austria",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "austria-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Austria",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "australia-sydney",
+      "name": "Australia — Sydney",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "australia-sydney-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Australia — Sydney",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "australia-sydney-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Australia — Sydney",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "australia-sydney-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Australia — Sydney",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "australia-sydney-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Australia — Sydney",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "australia-sydney-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Australia — Sydney",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "australia-sydney-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Australia — Sydney",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "africa-east",
+      "name": "Africa — East",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "africa-east-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Africa — East",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-east-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Africa — East",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-east-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Africa — East",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-east-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Africa — East",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-east-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Africa — East",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-east-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Africa — East",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "africa-west",
+      "name": "Africa — West",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "africa-west-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Africa — West",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-west-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Africa — West",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-west-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Africa — West",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-west-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Africa — West",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-west-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Africa — West",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "africa-west-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Africa — West",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "argentina-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Argentina",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "argentina-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Argentina",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "argentina-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Argentina",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "argentina-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Argentina",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "argentina-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Argentina",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "argentina-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Argentina",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "brazil-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Brazil",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "brazil-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Brazil",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "brazil-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Brazil",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "brazil-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Brazil",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "brazil-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Brazil",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "brazil-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Brazil",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "uk-london",
+      "name": "United Kingdom — London",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "uk-london-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "United Kingdom — London",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "uk-london-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "United Kingdom — London",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "uk-london-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "United Kingdom — London",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "uk-london-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "United Kingdom — London",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "uk-london-shared",
+          "host": "shared.steamstatic.com",
+          "region": "United Kingdom — London",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "uk-london-steamcontent",
+          "host": "steamcontent.com",
+          "region": "United Kingdom — London",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "germany-frankfurt",
+      "name": "Germany — Frankfurt",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "germany-frankfurt-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Germany — Frankfurt",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "germany-frankfurt-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Germany — Frankfurt",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "germany-frankfurt-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Germany — Frankfurt",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "germany-frankfurt-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Germany — Frankfurt",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "germany-frankfurt-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Germany — Frankfurt",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "germany-frankfurt-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Germany — Frankfurt",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "europe-west",
+      "name": "Europe — West",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "europe-west-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Europe — West",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-west-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Europe — West",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-west-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Europe — West",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-west-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Europe — West",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-west-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Europe — West",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-west-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Europe — West",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "europe-east",
+      "name": "Europe — East",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "europe-east-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Europe — East",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-east-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Europe — East",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-east-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Europe — East",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-east-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Europe — East",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-east-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Europe — East",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "europe-east-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Europe — East",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "india-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "India",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "india-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "India",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "india-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "India",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "india-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "India",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "india-shared",
+          "host": "shared.steamstatic.com",
+          "region": "India",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "india-steamcontent",
+          "host": "steamcontent.com",
+          "region": "India",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "canada-toronto",
+      "name": "Canada — Toronto",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "canada-toronto-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Canada — Toronto",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "canada-toronto-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Canada — Toronto",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "canada-toronto-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Canada — Toronto",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "canada-toronto-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Canada — Toronto",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "canada-toronto-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Canada — Toronto",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "canada-toronto-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Canada — Toronto",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "china-shanghai",
+      "name": "China — Shanghai",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "china-shanghai-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "China — Shanghai",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "china-shanghai-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "China — Shanghai",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "china-shanghai-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "China — Shanghai",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "china-shanghai-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "China — Shanghai",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "china-shanghai-shared",
+          "host": "shared.steamstatic.com",
+          "region": "China — Shanghai",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "china-shanghai-steamcontent",
+          "host": "steamcontent.com",
+          "region": "China — Shanghai",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "netherlands-amsterdam",
+      "name": "Netherlands — Amsterdam",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "netherlands-amsterdam-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Netherlands — Amsterdam",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "netherlands-amsterdam-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Netherlands — Amsterdam",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "netherlands-amsterdam-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Netherlands — Amsterdam",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "netherlands-amsterdam-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Netherlands — Amsterdam",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "netherlands-amsterdam-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Netherlands — Amsterdam",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "netherlands-amsterdam-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Netherlands — Amsterdam",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "poland-warsaw",
+      "name": "Poland — Warsaw",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "poland-warsaw-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Poland — Warsaw",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "poland-warsaw-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Poland — Warsaw",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "poland-warsaw-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Poland — Warsaw",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "poland-warsaw-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Poland — Warsaw",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "poland-warsaw-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Poland — Warsaw",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "poland-warsaw-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Poland — Warsaw",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "usa-new-york",
+      "name": "USA — New York",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "usa-new-york-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "USA — New York",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-new-york-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "USA — New York",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-new-york-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "USA — New York",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-new-york-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "USA — New York",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-new-york-shared",
+          "host": "shared.steamstatic.com",
+          "region": "USA — New York",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-new-york-steamcontent",
+          "host": "steamcontent.com",
+          "region": "USA — New York",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "usa-los-angeles",
+      "name": "USA — Los Angeles",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "usa-los-angeles-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "USA — Los Angeles",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-los-angeles-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "USA — Los Angeles",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-los-angeles-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "USA — Los Angeles",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-los-angeles-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "USA — Los Angeles",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-los-angeles-shared",
+          "host": "shared.steamstatic.com",
+          "region": "USA — Los Angeles",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-los-angeles-steamcontent",
+          "host": "steamcontent.com",
+          "region": "USA — Los Angeles",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "usa-chicago",
+      "name": "USA — Chicago",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "usa-chicago-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "USA — Chicago",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-chicago-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "USA — Chicago",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-chicago-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "USA — Chicago",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-chicago-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "USA — Chicago",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-chicago-shared",
+          "host": "shared.steamstatic.com",
+          "region": "USA — Chicago",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "usa-chicago-steamcontent",
+          "host": "steamcontent.com",
+          "region": "USA — Chicago",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "name": "Türkiye",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "turkey-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Türkiye",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "turkey-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Türkiye",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "turkey-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Türkiye",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "turkey-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Türkiye",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "turkey-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Türkiye",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "turkey-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Türkiye",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-kyiv",
+      "name": "Ukraine — Kyiv",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "ukraine-kyiv-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Ukraine — Kyiv",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "ukraine-kyiv-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Ukraine — Kyiv",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "ukraine-kyiv-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Ukraine — Kyiv",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "ukraine-kyiv-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Ukraine — Kyiv",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "ukraine-kyiv-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Ukraine — Kyiv",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "ukraine-kyiv-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Ukraine — Kyiv",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "finland-helsinki",
+      "name": "Finland — Helsinki",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "finland-helsinki-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Finland — Helsinki",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "finland-helsinki-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Finland — Helsinki",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "finland-helsinki-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Finland — Helsinki",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "finland-helsinki-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Finland — Helsinki",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "finland-helsinki-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Finland — Helsinki",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "finland-helsinki-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Finland — Helsinki",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "france-paris",
+      "name": "France — Paris",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "france-paris-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "France — Paris",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "france-paris-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "France — Paris",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "france-paris-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "France — Paris",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "france-paris-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "France — Paris",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "france-paris-shared",
+          "host": "shared.steamstatic.com",
+          "region": "France — Paris",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "france-paris-steamcontent",
+          "host": "steamcontent.com",
+          "region": "France — Paris",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "czech-prague",
+      "name": "Czechia — Prague",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "czech-prague-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Czechia — Prague",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "czech-prague-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Czechia — Prague",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "czech-prague-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Czechia — Prague",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "czech-prague-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Czechia — Prague",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "czech-prague-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Czechia — Prague",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "czech-prague-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Czechia — Prague",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "switzerland-zurich",
+      "name": "Switzerland — Zurich",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "switzerland-zurich-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Switzerland — Zurich",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "switzerland-zurich-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Switzerland — Zurich",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "switzerland-zurich-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Switzerland — Zurich",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "switzerland-zurich-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Switzerland — Zurich",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "switzerland-zurich-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Switzerland — Zurich",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "switzerland-zurich-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Switzerland — Zurich",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "sweden-stockholm",
+      "name": "Sweden — Stockholm",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "sweden-stockholm-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Sweden — Stockholm",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "sweden-stockholm-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Sweden — Stockholm",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "sweden-stockholm-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Sweden — Stockholm",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "sweden-stockholm-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Sweden — Stockholm",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "sweden-stockholm-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Sweden — Stockholm",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "sweden-stockholm-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Sweden — Stockholm",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "south-korea-seoul",
+      "name": "South Korea — Seoul",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "south-korea-seoul-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "South Korea — Seoul",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-korea-seoul-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "South Korea — Seoul",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-korea-seoul-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "South Korea — Seoul",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-korea-seoul-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "South Korea — Seoul",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-korea-seoul-shared",
+          "host": "shared.steamstatic.com",
+          "region": "South Korea — Seoul",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-korea-seoul-steamcontent",
+          "host": "steamcontent.com",
+          "region": "South Korea — Seoul",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "japan-tokyo",
+      "name": "Japan — Tokyo",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "japan-tokyo-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "Japan — Tokyo",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "japan-tokyo-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "Japan — Tokyo",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "japan-tokyo-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "Japan — Tokyo",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "japan-tokyo-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "Japan — Tokyo",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "japan-tokyo-shared",
+          "host": "shared.steamstatic.com",
+          "region": "Japan — Tokyo",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "japan-tokyo-steamcontent",
+          "host": "steamcontent.com",
+          "region": "Japan — Tokyo",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    },
+    {
+      "id": "south-africa-johannesburg",
+      "name": "South Africa — Johannesburg",
+      "description": "Steam profile: global CDN hosts; the nearest edge is selected via DNS/Anycast.",
+      "servers": [
+        {
+          "id": "south-africa-johannesburg-cloudflare",
+          "host": "cdn.cloudflare.steamstatic.com",
+          "region": "South Africa — Johannesburg",
+          "description": "Cloudflare • Steam client installer",
+          "test_url": "https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-africa-johannesburg-akamai",
+          "host": "cdn.akamai.steamstatic.com",
+          "region": "South Africa — Johannesburg",
+          "description": "Akamai • Steam client installer",
+          "test_url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-africa-johannesburg-fastly",
+          "host": "cdn.fastly.steamstatic.com",
+          "region": "South Africa — Johannesburg",
+          "description": "Fastly • Steam client installer",
+          "test_url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-africa-johannesburg-steamstatic",
+          "host": "cdn.steamstatic.com",
+          "region": "South Africa — Johannesburg",
+          "description": "Steam static • shared edge domain",
+          "test_url": "https://cdn.steamstatic.com/client/installer/SteamSetup.exe",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-africa-johannesburg-shared",
+          "host": "shared.steamstatic.com",
+          "region": "South Africa — Johannesburg",
+          "description": "Steam static • media asset 1920×1080",
+          "test_url": "https://shared.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+          "protocol": "https",
+          "enabled": true,
+          "source": "builtin"
+        },
+        {
+          "id": "south-africa-johannesburg-steamcontent",
+          "host": "steamcontent.com",
+          "region": "South Africa — Johannesburg",
+          "description": "SteamPipe / manifests; no public test_url",
+          "test_url": "",
+          "protocol": "https",
+          "enabled": false,
+          "source": "builtin"
+        }
+      ]
+    }
+  ]
+}
