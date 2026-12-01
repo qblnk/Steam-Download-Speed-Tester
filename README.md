@@ -11,27 +11,6 @@ is available in **English, Russian, Spanish, German and French**.
 
 ---
 
-## Features
-
-- **Check every region with one button.** No need to choose a country or server
-  manually: the app walks the whole catalogue by itself.
-- **32 Steam region profiles** and **160 enabled CDN servers**.
-- **Real downloads written to disk**, not a simulated speed value.
-- **Clear recommendation:** best region, best CDN, speed and ping.
-- **Speed in Mbit/s** — the same unit used by Steam, ISPs and Speedtest.
-- **Total throughput** during the test and peak aggregate throughput afterwards.
-- **Five-language interface:** English (default), Russian, Spanish, German and
-  French. Switch languages directly in the app or with a CLI flag.
-- **Automatic cleanup:** temporary files are removed after the test, on cancel
-  and when the window is closed.
-- **Disk validation:** minimum free space and a real write test before start.
-- **One-click cancel** with correct thread shutdown and cleanup.
-- **Retries and timeouts** for unstable connections.
-- **Rotating logs** for troubleshooting.
-- **Ready-to-run Windows exe** in the `dist/` folder.
-
----
-
 ## How it works
 
 1. The app lists available disks and validates the selected path.
@@ -56,7 +35,7 @@ latency to the CDN.
 
 ### Ready-made exe (Windows)
 
-1. Open the `dist/` folder.
+1. Download the latest release.
 2. Run `SteamDownloadSpeedTester.exe`.
 3. Choose a disk.
 4. Press **“▶ CHECK ALL REGIONS”**.
@@ -119,14 +98,6 @@ python main.py
 All temporary files are created in a hidden folder on the selected disk and are
 deleted automatically. Before starting, the app verifies that at least
 **512 MB** of free space is available and that writing is actually possible.
-
-### Language selection
-
-- **GUI:** use the small button in the top-left corner. It shows the current
-  language code (`EN`, `RU`, `ES`, `DE`, `FR`); click it to open a compact
-  dropdown.
-- **CLI:** pass `--lang` (or `--language`) with one of `en`, `ru`, `es`, `de`,
-  `fr`:
 
 ```bat
 SteamDownloadSpeedTester.exe --lang de
@@ -194,26 +165,12 @@ pyinstaller --noconfirm --clean --windowed --onefile ^
   main.py
 ```
 
-The finished file is `dist\SteamDownloadSpeedTester.exe`. You can also run
-`build_exe.bat`, which installs PyInstaller and builds the app.
+You can also run `build_exe.bat`, which installs PyInstaller and builds the app.
 
 For Linux/macOS, replace the separator in `--add-data` with `:`.
 
 If the exe does not start, build without `--windowed` to see the console
 traceback.
-
----
-
-## Publishing on GitHub
-
-1. Create an empty repository on GitHub.
-2. Upload the contents of this folder: source files, `assets/`, documentation
-   and `dist/`.
-3. Make sure `__pycache__/`, `.venv/` and `build/` are not included — they are
-   already listed in `.gitignore`.
-4. The finished exe is about 36 MB. If the GitHub web interface rejects a file
-   of that size, use GitHub Desktop or `git push`, or attach the exe to the
-   **Releases** section.
 
 ---
 
