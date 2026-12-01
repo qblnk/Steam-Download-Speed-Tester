@@ -1,13 +1,13 @@
-# Журнал изменений
+# Changelog
 
-Все заметные изменения проекта фиксируются в этом файле.
+All notable changes to this project are recorded in this file.
 
-Формат записи:
+Entry format:
 
-- **Добавлено** — новые возможности.
-- **Изменено** — изменения существующего поведения.
-- **Исправлено** — исправления ошибок.
-- **Удалено** — то, что больше не поддерживается.
+- **Added** — new features.
+- **Changed** — changes to existing behaviour.
+- **Fixed** — bug fixes.
+- **Removed** — features that are no longer supported.
 
 ---
 
