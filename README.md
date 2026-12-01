@@ -237,5 +237,7 @@ MIT. See the [LICENSE](LICENSE) file for details.
 Steam and the Steam logo are trademarks of Valve Corporation. This project is
 not affiliated with or endorsed by Valve.
 
-## Поддержка
-TNmT4JFVhDvGCQEvYdh68ZYkNfJBy7BAts USDT TRC20
+---
+
+## Support
+`TNmT4JFVhDvGCQEvYdh68ZYkNfJBy7BAts` USDT TRC20
